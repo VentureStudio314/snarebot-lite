@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snarebot-lite"
+version = "0.1.0"
+description = "Local checks for agent skill folders and MCP configs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "SNAREly Labs"}]
+dependencies = []
+
+[project.scripts]
+snarebot-lite = "snarebot_lite.__main__:main"
+
+[tool.setuptools]
+packages = ["snarebot_lite"]
